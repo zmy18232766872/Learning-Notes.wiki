@@ -1,4 +1,10 @@
 # 1、setTimeout定时器
+> setTimeout(code,millisec)
+
+setTimeout() 方法用于在指定的毫秒数后调用函数或计算表达式。
+注：调用过程中，可以使用clearTimeout(id_of_settimeout)终止
+- code  必需，要调用的函数后要执行的 JavaScript 代码串。
+- millisec  必需，在执行代码前需等待的毫秒数。
 
 例子1：  
 ```
@@ -8,7 +14,7 @@
      }, i*1000 );
  }
 ```
-- 输出:
+输出:
 ```
 427(唯一ID) 
 6 
@@ -27,7 +33,7 @@
 }, 0);
 console.log('other actions.');
 ```
-- 输出：
+输出：
 ```
 other actions. 
 setTimeout actions。
@@ -65,4 +71,10 @@ for (var i=1; i<=5; i++) {
 4
 5
 ```
+# 2、setInterval定时器
+使用方法：
+> setInterval(code,millisec[,"lang"])
+- code:执行的代码段
+- millisec：周期性执行或调用 code 之间的时间间隔，以毫秒计。
 
+# 3、settimeout和setinterval 区别
